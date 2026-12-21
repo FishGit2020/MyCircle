@@ -37,7 +37,7 @@
     "graphql": "^16.13.2",
     "graphql-depth-limit": "^1.1.0",
     "graphql-subscriptions": "^3.0.0",
-    "mammoth": "^1.8.0",
+    "mammoth": "^1.12.3",
     "node-cache": "^5.1.2",
     "openai": "^4.73.0",
     "pdfjs-dist": "^5.6.205",
